@@ -1,0 +1,2 @@
+condition,seed_a,generation_a,seed_b,generation_b,games,sims,opening_seed,seed_a_wins,seed_b_wins,draws,seed_a_score_rate,confidence_low,confidence_high,seed_a_score_as_first,seed_a_score_as_second,conclusion,complete
+mancala-6,42,140,43,100,1000,200,9500000,462,471,67,0.4955,0.48015028852111635,0.5108497114788836,0.611,0.38,no_significant_difference,True

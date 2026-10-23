@@ -1,0 +1,15 @@
+{
+  "definition": "Replace this text with one common complexity definition used for every condition",
+  "citation": "Replace this text with full source citations and calculation details",
+  "log10_values": {
+    "othello_4": 0.0,
+    "hex_4": 0.0,
+    "mancala_4": 0.0,
+    "connect4_7x6": 0.0,
+    "mancala_6": 0.0,
+    "othello_6": 0.0,
+    "hex_6": 0.0,
+    "othello_8": 0.0,
+    "hex_8": 0.0
+  }
+}

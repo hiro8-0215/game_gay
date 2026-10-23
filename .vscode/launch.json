@@ -1,0 +1,941 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "解析: 保存JSONから全グラフ・集計（GPU不要）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_saved_results.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--all"
+      ]
+    },
+    {
+      "name": "解析: ゲーム・seed指定（保存JSONのみ）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_saved_results.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--game",
+        "${input:savedGame}",
+        "--seed",
+        "${input:seed}"
+      ]
+    },
+    {
+      "name": "対戦: 学習済みAIとクリック操作で遊ぶ",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/play_trained_model_ui.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false
+    },
+    {
+      "name": "対戦: 友達と2人でクリック操作",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/play_trained_model_ui.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--friends"
+      ]
+    },
+    {
+      "name": "全条件: Othello8を除外して指定seedを最低飽和まで学習・評価",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_fixed_seed_campaign.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--campaign-profile",
+        "minimum",
+        "--seed",
+        "${input:seed}",
+        "--exclude-condition",
+        "othello-8",
+        "--minimum-free-gib",
+        "5"
+      ]
+    },
+    {
+      "name": "一括実験: オセロ全条件→マンカラ（温度監視）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--othello-4-target",
+        "${input:batchOthello4Target}",
+        "--othello-6-target",
+        "${input:batchOthello6Target}",
+        "--othello-8-target",
+        "${input:batchOthello8Target}",
+        "--mancala-target",
+        "${input:batchMancalaTarget}"
+      ]
+    },
+    {
+      "name": "マンカラ: 指定seedを4穴→6穴で学習（C++・温度監視）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--mancala-only",
+        "--mancala-seed",
+        "${input:seed}",
+        "--mancala-target",
+        "${input:mancalaIterations}"
+      ]
+    },
+    {
+      "name": "マンカラ: 1seedを学習",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_mancala_experiment.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "マンカラ固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "mancala",
+        "AZ_SIZE": "${input:mancalaPits}",
+        "AZ_SEED": "${input:seed}",
+        "AZ_NUM_ITERS": "${input:mancalaIterations}",
+        "AZ_ONLINE_EVAL": "off"
+      }
+    },
+    {
+      "name": "マンカラ: 全3seedを順番に学習",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all_mancala_seeds.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "preLaunchTask": "マンカラ固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "mancala",
+        "AZ_SIZE": "${input:mancalaPits}",
+        "AZ_NUM_ITERS": "${input:mancalaIterations}",
+        "AZ_ONLINE_EVAL": "off"
+      }
+    },
+    {
+      "name": "検証: マンカラ飽和・1条件（穴数・seed指定）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_mancala_saturation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "マンカラ固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "mancala",
+        "AZ_SIZE": "${input:mancalaPits}",
+        "AZ_SEED": "${input:seed}",
+        "AZ_NUM_ITERS": "${input:mancalaIterations}"
+      }
+    },
+    {
+      "name": "マンカラ: 全3seedの飽和を事後評価・集計",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_all_mancala_saturation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "preLaunchTask": "マンカラ固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "mancala",
+        "AZ_SIZE": "${input:mancalaPits}",
+        "AZ_NUM_ITERS": "${input:mancalaIterations}"
+      }
+    },
+    {
+      "name": "検証: マンカラ固定アンカー・1条件（穴数・seed指定）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_mancala_latest_vs_history.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "マンカラ固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "mancala",
+        "AZ_SIZE": "${input:mancalaPits}",
+        "AZ_SEED": "${input:seed}",
+        "AZ_NUM_ITERS": "${input:mancalaIterations}"
+      },
+      "args": [
+        "--anchor-generation",
+        "${input:anchorGeneration}",
+        "--step",
+        "5"
+      ]
+    },
+    {
+      "name": "固定実験: 条件を選択して学習",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_experiment.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "othello",
+        "AZ_SIZE": "${input:boardSize}",
+        "AZ_SEED": "${input:seed}",
+        "AZ_NUM_ITERS": "${input:numIterations}",
+        "AZ_ONLINE_EVAL": "${input:onlineEvaluation}",
+        "AZ_4X4_EVERY_GEN_CHECKPOINTS": "${input:fourDenseCheckpoints}"
+      }
+    },
+    {
+      "name": "固定実験: 指定盤面の全seedを順番に学習",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all_seeds.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "preLaunchTask": "固定プロトコルを検証",
+      "env": {
+        "AZ_GAME": "othello",
+        "AZ_SIZE": "${input:boardSize}",
+        "AZ_NUM_ITERS": "${input:numIterations}",
+        "AZ_ONLINE_EVAL": "${input:onlineEvaluation}",
+        "AZ_4X4_EVERY_GEN_CHECKPOINTS": "${input:fourDenseCheckpoints}"
+      }
+    },
+    {
+      "name": "固定実験: 保存checkpointから飽和評価",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_saturation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "AZ_GAME": "othello",
+        "AZ_SIZE": "${input:boardSize}",
+        "AZ_SEED": "${input:seed}",
+        "AZ_4X4_EVERY_GEN_CHECKPOINTS": "${input:fourDenseCheckpoints}"
+      }
+    },
+    {
+      "name": "固定実験: 全条件を集計",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_scaling.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "固定実験: 固定アンカー対学習履歴",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_multiseed_latest_vs_history.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "env": {
+        "AZ_GAME": "othello",
+        "AZ_SIZE": "4",
+        "AZ_4X4_EVERY_GEN_CHECKPOINTS": "on"
+      },
+      "args": [
+        "--anchor-generation",
+        "20",
+        "--step",
+        "1",
+        "--start-generation",
+        "0",
+        "--end-generation",
+        "20"
+      ]
+    },
+    {
+      "name": "検証: Othello8 第420世代対395～415（各1000局）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_latest_vs_history.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "AZ_GAME": "othello",
+        "AZ_SIZE": "8",
+        "AZ_SEED": "42",
+        "AZ_4X4_EVERY_GEN_CHECKPOINTS": "off"
+      },
+      "args": [
+        "--anchor-generation",
+        "420",
+        "--start-generation",
+        "395",
+        "--end-generation",
+        "415",
+        "--step",
+        "5",
+        "--games",
+        "1000",
+        "--analysis-tag",
+        "recent5_g395_g415_1000games"
+      ]
+    },
+    {
+      "name": "検証: Othelloの指定2世代だけ対戦",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_othello_pair_evaluation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "args": [
+        "--size",
+        "${input:pairOthelloSize}",
+        "--seed",
+        "${input:seed}",
+        "--new-generation",
+        "${input:pairNewGeneration}",
+        "--old-generation",
+        "${input:pairOldGeneration}",
+        "--games",
+        "${input:pairEvaluationGames}"
+      ]
+    },
+    {
+      "name": "速報検証: Othello 8×8・最新世代（50局）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_latest_vs_history.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "AZ_GAME": "othello",
+        "AZ_SIZE": "8",
+        "AZ_SEED": "42",
+        "AZ_4X4_EVERY_GEN_CHECKPOINTS": "off"
+      },
+      "args": [
+        "--anchor-generation",
+        "latest",
+        "--step",
+        "5",
+        "--games",
+        "50",
+        "--analysis-tag",
+        "preview50"
+      ]
+    },
+    {
+      "name": "検証: 固定アンカー・1条件",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_fixed_anchor_evaluations.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "args": [
+        "--scope",
+        "one",
+        "--size",
+        "${input:boardSize}",
+        "--seed",
+        "${input:seed}",
+        "--anchor-generation",
+        "${input:anchorGeneration}",
+        "--step",
+        "${input:evaluationHistoryStep}"
+      ]
+    },
+    {
+      "name": "検証: 固定アンカー・seed42固定（3盤面）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_fixed_anchor_evaluations.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "args": [
+        "--scope",
+        "seed42",
+        "--anchor-generation",
+        "${input:anchorGeneration}",
+        "--step",
+        "${input:evaluationHistoryStep}"
+      ]
+    },
+    {
+      "name": "検証: 固定アンカー・全9条件",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_fixed_anchor_evaluations.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "args": [
+        "--scope",
+        "all9",
+        "--anchor-generation",
+        "${input:anchorGeneration}",
+        "--step",
+        "${input:evaluationHistoryStep}"
+      ]
+    },
+    {
+      "name": "比較ゲーム: Connect Four / Hex 1条件を学習",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_crossgame_experiment.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "Connect Four・Hex固定プロトコルを検証",
+      "env": {
+        "CG_GAME": "${input:crossGame}",
+        "CG_SIZE": "${input:crossGameSize}",
+        "CG_SEED": "${input:seed}",
+        "CG_NUM_ITERS": "${input:crossGameIterations}",
+        "CG_ONLINE_EVAL": "${input:onlineEvaluation}",
+        "CG_4X4_EVERY_GEN_CHECKPOINTS": "on"
+      }
+    },
+    {
+      "name": "比較ゲーム: 選択条件の全3seedを順番に学習（温度監視）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all_crossgame_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--scope",
+        "one",
+        "--game",
+        "${input:crossGame}",
+        "--size",
+        "${input:crossGameSize}",
+        "--connect4-target",
+        "${input:crossGameIterations}",
+        "--hex-4-target",
+        "${input:crossGameIterations}",
+        "--hex-6-target",
+        "${input:crossGameIterations}",
+        "--hex-8-target",
+        "${input:crossGameIterations}"
+      ]
+    },
+    {
+      "name": "比較ゲーム: 全12条件を順番に学習（温度監視）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all_crossgame_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--connect4-target",
+        "${input:crossConnect4Target}",
+        "--hex-4-target",
+        "${input:crossHex4Target}",
+        "--hex-6-target",
+        "${input:crossHex6Target}",
+        "--hex-8-target",
+        "${input:crossHex8Target}"
+      ]
+    },
+    {
+      "name": "比較ゲーム: 固定アンカー対学習履歴（主解析・5世代）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_crossgame_latest_vs_history.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "Connect Four・Hex固定プロトコルを検証",
+      "env": {
+        "CG_GAME": "${input:crossGame}",
+        "CG_SIZE": "${input:crossGameSize}",
+        "CG_SEED": "${input:seed}",
+        "CG_NUM_ITERS": "${input:crossGameIterations}",
+        "CG_4X4_EVERY_GEN_CHECKPOINTS": "on"
+      },
+      "args": [
+        "--anchor-generation",
+        "${input:anchorGeneration}",
+        "--step",
+        "5"
+      ]
+    },
+    {
+      "name": "Hex 4x4: 固定アンカー対学習履歴（補助・1世代）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_crossgame_latest_vs_history.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "Connect Four・Hex固定プロトコルを検証",
+      "env": {
+        "CG_GAME": "hex",
+        "CG_SIZE": "4",
+        "CG_SEED": "${input:seed}",
+        "CG_NUM_ITERS": "${input:crossGameIterations}",
+        "CG_4X4_EVERY_GEN_CHECKPOINTS": "on"
+      },
+      "args": [
+        "--anchor-generation",
+        "${input:anchorGeneration}",
+        "--step",
+        "1",
+        "--start-generation",
+        "${input:crossFineStartGeneration}",
+        "--end-generation",
+        "${input:crossFineEndGeneration}"
+      ]
+    },
+    {
+      "name": "比較ゲーム: 保存checkpointから飽和評価",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_crossgame_saturation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "Connect Four・Hex固定プロトコルを検証",
+      "env": {
+        "CG_GAME": "${input:crossGame}",
+        "CG_SIZE": "${input:crossGameSize}",
+        "CG_SEED": "${input:seed}",
+        "CG_NUM_ITERS": "${input:crossGameIterations}",
+        "CG_4X4_EVERY_GEN_CHECKPOINTS": "on"
+      }
+    },
+    {
+      "name": "比較ゲーム: 全12条件の飽和を事後評価・集計",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_all_crossgame_saturation.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "preLaunchTask": "Connect Four・Hex固定プロトコルを検証"
+    },
+    {
+      "name": "比較ゲーム: 全ゲームの飽和結果を集計",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyze_crossgame_summary.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "レポート用: Othello8→Connect Four→Hex4→Hex6 学習・正式評価",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_missing_seed42_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--scope",
+        "interim-report",
+        "--othello-8-target",
+        "${input:reportOthello8Target}",
+        "--connect4-target",
+        "${input:reportConnect4Target}",
+        "--hex-4-target",
+        "${input:reportHex4Target}",
+        "--hex-6-target",
+        "${input:reportHex6Target}",
+        "--minimum-free-gib",
+        "5"
+      ]
+    },
+    {
+      "name": "seed42: 不足条件を予定飽和まで順番実行・評価",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_missing_seed42_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--minimum-free-gib",
+        "5"
+      ]
+    },
+    {
+      "name": "seed42: 予定確認のみ（学習は開始しない・dry-run）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_missing_seed42_experiments.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--dry-run",
+        "--minimum-free-gib",
+        "5"
+      ]
+    },
+    {
+      "name": "検証: seed間の最終モデル対戦（全ゲーム対応）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/evaluate_cross_seed_finals.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": false,
+      "args": [
+        "--condition",
+        "${input:crossSeedCondition}",
+        "--seed-a",
+        "${input:crossSeedA}",
+        "--seed-b",
+        "${input:crossSeedB}",
+        "--games",
+        "1000",
+        "--sims",
+        "200",
+        "--chunk-games",
+        "100"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "crossSeedCondition",
+      "type": "pickString",
+      "description": "最終モデル同士を対戦させるゲーム条件",
+      "options": [
+        "othello-4",
+        "othello-6",
+        "othello-8",
+        "mancala-4",
+        "mancala-6",
+        "connect4",
+        "hex-4",
+        "hex-6",
+        "hex-8"
+      ],
+      "default": "mancala-6"
+    },
+    {
+      "id": "crossSeedA",
+      "type": "pickString",
+      "description": "対戦モデルAの学習seed",
+      "options": [
+        "42",
+        "43",
+        "44"
+      ],
+      "default": "42"
+    },
+    {
+      "id": "crossSeedB",
+      "type": "pickString",
+      "description": "対戦モデルBの学習seed（Aとは別）",
+      "options": [
+        "42",
+        "43",
+        "44"
+      ],
+      "default": "43"
+    },
+    {
+      "id": "pairOthelloSize",
+      "type": "pickString",
+      "description": "指定2世代対戦のOthello盤面サイズ",
+      "options": [
+        "4",
+        "6",
+        "8"
+      ],
+      "default": "8"
+    },
+    {
+      "id": "pairNewGeneration",
+      "type": "promptString",
+      "description": "新しい側の世代（latestまたは保存済み世代）",
+      "default": "latest"
+    },
+    {
+      "id": "pairOldGeneration",
+      "type": "promptString",
+      "description": "対戦させる過去世代（保存済み世代）",
+      "default": "405"
+    },
+    {
+      "id": "pairEvaluationGames",
+      "type": "pickString",
+      "description": "指定2世代対戦の局数（正式判定は1000）",
+      "options": [
+        "50",
+        "200",
+        "1000"
+      ],
+      "default": "1000"
+    },
+    {
+      "id": "reportOthello8Target",
+      "type": "promptString",
+      "description": "レポート用Othello 8×8停止世代（5の倍数）",
+      "default": "500"
+    },
+    {
+      "id": "reportConnect4Target",
+      "type": "promptString",
+      "description": "レポート用Connect Four停止世代（5の倍数）",
+      "default": "200"
+    },
+    {
+      "id": "reportHex4Target",
+      "type": "promptString",
+      "description": "レポート用Hex 4×4停止世代（5の倍数）",
+      "default": "50"
+    },
+    {
+      "id": "reportHex6Target",
+      "type": "promptString",
+      "description": "レポート用Hex 6×6停止世代（5の倍数）",
+      "default": "200"
+    },
+    {
+      "id": "batchOthello4Target",
+      "type": "promptString",
+      "description": "一括実行のオセロ4×4停止世代（現在計画20・5の倍数）",
+      "default": "20"
+    },
+    {
+      "id": "batchOthello6Target",
+      "type": "promptString",
+      "description": "一括実行のオセロ6×6停止世代（現在計画150・5の倍数）",
+      "default": "150"
+    },
+    {
+      "id": "batchOthello8Target",
+      "type": "promptString",
+      "description": "一括実行のオセロ8×8停止世代（現在計画400・5の倍数）",
+      "default": "400"
+    },
+    {
+      "id": "batchMancalaTarget",
+      "type": "promptString",
+      "description": "一括実行のマンカラ停止世代（5の倍数・上限200）",
+      "default": "200"
+    },
+    {
+      "id": "mancalaPits",
+      "type": "pickString",
+      "description": "マンカラ条件を選択（穴数, 初期石数は4固定）",
+      "options": [
+        "4",
+        "6"
+      ],
+      "default": "4"
+    },
+    {
+      "id": "mancalaIterations",
+      "type": "promptString",
+      "description": "マンカラの今回停止世代（5の倍数・上限200。最終解析は3seed同一上限）",
+      "default": "200"
+    },
+    {
+      "id": "boardSize",
+      "type": "pickString",
+      "description": "オセロの盤面サイズを選択",
+      "options": [
+        "4",
+        "6",
+        "8"
+      ],
+      "default": "4"
+    },
+    {
+      "id": "seed",
+      "type": "pickString",
+      "description": "独立試行のseedを選択",
+      "options": [
+        "42",
+        "43",
+        "44"
+      ],
+      "default": "42"
+    },
+    {
+      "id": "numIterations",
+      "type": "promptString",
+      "description": "今回停止する世代（5の倍数。同じ条件で後から増加可能）",
+      "default": "100"
+    },
+    {
+      "id": "onlineEvaluation",
+      "type": "pickString",
+      "description": "学習中の飽和評価（offでも後から実行可能）",
+      "options": [
+        "off",
+        "on"
+      ],
+      "default": "off"
+    },
+    {
+      "id": "fourDenseCheckpoints",
+      "type": "pickString",
+      "description": "4×4だけ毎世代checkpointを保存（6×6・8×8は常に5世代ごと）",
+      "options": [
+        "on",
+        "off"
+      ],
+      "default": "on"
+    },
+    {
+      "id": "anchorGeneration",
+      "type": "promptString",
+      "description": "固定するアンカー世代（latest または保存済みの5の倍数）",
+      "default": "latest"
+    },
+    {
+      "id": "historyStep",
+      "type": "pickString",
+      "description": "何世代おきに履歴モデルと対戦するか",
+      "options": [
+        "1",
+        "5",
+        "10",
+        "20",
+        "40"
+      ],
+      "default": "5"
+    },
+    {
+      "id": "crossFineStartGeneration",
+      "type": "promptString",
+      "description": "Hex 4×4補助解析の開始世代（毎世代評価する範囲）",
+      "default": "0"
+    },
+    {
+      "id": "crossFineEndGeneration",
+      "type": "promptString",
+      "description": "Hex 4×4補助解析の終了世代（アンカー世代以下）",
+      "default": "50"
+    },
+    {
+      "id": "evaluationHistoryStep",
+      "type": "pickString",
+      "description": "固定アンカー検証の履歴間隔（auto: 4×4は1、6×6・8×8は5）",
+      "options": [
+        "auto",
+        "1",
+        "5",
+        "10",
+        "20",
+        "40"
+      ],
+      "default": "auto"
+    },
+    {
+      "id": "crossGame",
+      "type": "pickString",
+      "description": "比較ゲームを選択",
+      "options": [
+        "connect4",
+        "hex"
+      ],
+      "default": "connect4"
+    },
+    {
+      "id": "crossGameSize",
+      "type": "pickString",
+      "description": "Connect Fourは7、Hexは4/6/8を選択",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "8"
+      ],
+      "default": "7"
+    },
+    {
+      "id": "crossGameIterations",
+      "type": "promptString",
+      "description": "今回停止する世代（5の倍数。同じ条件で後から増加可能）",
+      "default": "200"
+    },
+    {
+      "id": "crossConnect4Target",
+      "type": "promptString",
+      "description": "全条件実行のConnect Four 7×6停止世代（5の倍数）",
+      "default": "200"
+    },
+    {
+      "id": "crossHex4Target",
+      "type": "promptString",
+      "description": "全条件実行のHex 4×4停止世代（5の倍数）",
+      "default": "200"
+    },
+    {
+      "id": "crossHex6Target",
+      "type": "promptString",
+      "description": "全条件実行のHex 6×6停止世代（5の倍数）",
+      "default": "200"
+    },
+    {
+      "id": "crossHex8Target",
+      "type": "promptString",
+      "description": "全条件実行のHex 8×8停止世代（5の倍数）",
+      "default": "400"
+    },
+    {
+      "id": "savedGame",
+      "type": "pickString",
+      "description": "保存結果を表示するゲーム",
+      "options": [
+        "othello",
+        "mancala",
+        "connect4",
+        "hex"
+      ],
+      "default": "othello"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Preserve the exact exported bytes, including source files whose historical
+# SHA-256 values are recorded in experiment manifests.
+* -text

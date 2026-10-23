@@ -1,0 +1,10 @@
+# Fixed-protocol PyTorch experiment dependencies (validated with Python 3.10).
+# Legacy Keras/TensorFlow game examples are intentionally outside this study.
+--extra-index-url https://download.pytorch.org/whl/cu124
+coloredlogs==15.0.1
+humanfriendly==10.0
+matplotlib==3.10.8
+numpy==1.26.4
+pybind11==3.0.4
+torch==2.5.1+cu124
+tqdm==4.64.0

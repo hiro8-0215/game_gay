@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "primary_outcome": "saturation onset generation and cumulative raw self-play positions",
+  "raw_positions_per_generation": 25000,
+  "pooling_warning": "This is a descriptive cross-game comparison. Game rule, action-space, horizon and topology differ; do not interpret state-space size as the only causal variable. Kalah also uses a topology-matched MLP rather than the shared convolutional trunk.",
+  "complexity": null,
+  "conditions": [
+    {
+      "id": "othello_4",
+      "label": "Othello 4x4",
+      "run_pattern": "othello_4_state_space_fixed_fixed-v4_perf-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_4_state_space_fixed_fixed-v4_perf-v1_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_4_state_space_fixed_fixed-v4_perf-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_4_state_space_fixed_fixed-v4_perf-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "hex_4",
+      "label": "Hex 4x4",
+      "run_pattern": "hex_4_state_space_fixed_fixed-v4_placement-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_4_state_space_fixed_fixed-v4_placement-v1_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_4_state_space_fixed_fixed-v4_placement-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_4_state_space_fixed_fixed-v4_placement-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "mancala_4",
+      "label": "Kalah(4,4)",
+      "run_pattern": "mancala_4_external_validity_mancala-v1_native-mcts-v2_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\mancala_4_external_validity_mancala-v1_native-mcts-v2_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\mancala_4_external_validity_mancala-v1_native-mcts-v2_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "connect4_7x6",
+      "label": "Connect Four 7x6",
+      "run_pattern": "connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "mancala_6",
+      "label": "Kalah(6,4)",
+      "run_pattern": "mancala_6_external_validity_mancala-v1_native-mcts-v2_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\mancala_6_external_validity_mancala-v1_native-mcts-v2_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\mancala_6_external_validity_mancala-v1_native-mcts-v2_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "othello_6",
+      "label": "Othello 6x6",
+      "run_pattern": "othello_6_state_space_fixed_fixed-v4_perf-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "confirmed",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_6_state_space_fixed_fixed-v4_perf-v1_seed42",
+          "saturation_onset_generation": 35,
+          "saturation_confirmation_generation": 55,
+          "last_evaluated_generation": 150,
+          "cumulative_raw_positions_at_onset": 875000
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_6_state_space_fixed_fixed-v4_perf-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_6_state_space_fixed_fixed-v4_perf-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 1,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "hex_6",
+      "label": "Hex 6x6",
+      "run_pattern": "hex_6_state_space_fixed_fixed-v4_placement-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_6_state_space_fixed_fixed-v4_placement-v1_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_6_state_space_fixed_fixed-v4_placement-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_6_state_space_fixed_fixed-v4_placement-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "othello_8",
+      "label": "Othello 8x8",
+      "run_pattern": "othello_8_state_space_fixed_fixed-v4_perf-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_8_state_space_fixed_fixed-v4_perf-v1_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_8_state_space_fixed_fixed-v4_perf-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\othello_8_state_space_fixed_fixed-v4_perf-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    },
+    {
+      "id": "hex_8",
+      "label": "Hex 8x8",
+      "run_pattern": "hex_8_state_space_fixed_fixed-v4_placement-v1_seed{seed}",
+      "seed_results": [
+        {
+          "seed": 42,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_8_state_space_fixed_fixed-v4_placement-v1_seed42",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 43,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_8_state_space_fixed_fixed-v4_placement-v1_seed43",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        },
+        {
+          "seed": 44,
+          "status": "missing",
+          "run_dir": "C:\\Users\\hero\\..gemini\\antigravity\\scratch\\alpha-zero-general-master\\alpha-zero-general-master\\experiments\\hex_8_state_space_fixed_fixed-v4_placement-v1_seed44",
+          "saturation_onset_generation": null,
+          "last_evaluated_generation": null
+        }
+      ],
+      "all_seeds_confirmed": false,
+      "confirmed_seed_count": 0,
+      "saturation_onset_median": null,
+      "saturation_onset_min": null,
+      "saturation_onset_max": null,
+      "raw_positions_median": null
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Connect Four・Hex C++拡張をビルド",
+      "type": "shell",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "setup_placement.py",
+        "build_ext",
+        "--inplace"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Connect Four・Hex固定プロトコルを検証",
+      "type": "shell",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "Connect Four・Hex C++拡張をビルド"
+      ],
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-B",
+        "validate_crossgame_protocol.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "マンカラC++拡張をビルド",
+      "type": "shell",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "setup_mancala.py",
+        "build_ext",
+        "--inplace"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "マンカラ固定プロトコルを検証",
+      "type": "shell",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "マンカラC++拡張をビルド"
+      ],
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-B",
+        "validate_all_mancala_protocols.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "固定プロトコルを検証",
+      "type": "shell",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-B",
+        "validate_protocol.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+anchor_generation,opponent_generation,anchor_wins,opponent_wins,draws,total,anchor_score_rate,confidence_low,confidence_high,equivalent_to_anchor,anchor_wins_as_first,anchor_wins_as_second,opponent_wins_as_first,opponent_wins_as_second,draws_anchor_first,draws_anchor_second,opponent_checkpoint_sha256
+80,0,995,4,1,1000,0.9955,0.9914746276638192,0.9995253723361809,False,499,496,4,0,1,0,552207ffad0d0e6c011fb01dab5ecfec11b59b6f63b4f3fc4e75574a27f04149

@@ -1,0 +1,82 @@
+"""Run all pre-registered Mancala seeds sequentially."""
+
+from __future__ import annotations
+
+import argparse
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+from mancala_protocol import apply
+
+
+config = apply()
+
+
+def _arguments():
+    parser = argparse.ArgumentParser(
+        description="Train standard Mancala sequentially for seeds 42, 43 and 44."
+    )
+    parser.add_argument("--dry-run", action="store_true")
+    return parser.parse_args()
+
+
+def _stop_child(child):
+    if child.poll() is not None:
+        return
+    child.terminate()
+    try:
+        child.wait(timeout=15)
+    except subprocess.TimeoutExpired:
+        child.kill()
+        child.wait()
+
+
+def main():
+    args = _arguments()
+    base_dir = Path(__file__).resolve().parent
+    entrypoint = base_dir / "run_mancala_experiment.py"
+    seeds = tuple(config.SEEDS)
+    print(
+        f"Mancala external-validity run: Kalah({config.SIZE},4), "
+        f"stop_generation={config.NUM_ITERS}, seeds={list(seeds)}",
+        flush=True,
+    )
+    if args.dry_run:
+        for seed in seeds:
+            print(f"  seed {seed}: {config.experiment_name(seed=seed)}")
+        return
+
+    for index, seed in enumerate(seeds, start=1):
+        print(
+            f"\n===== [{index}/{len(seeds)}] Mancala seed {seed} =====",
+            flush=True,
+        )
+        environment = os.environ.copy()
+        environment.update({
+            "AZ_GAME": "mancala",
+            "AZ_SIZE": str(config.SIZE),
+            "AZ_SEED": str(seed),
+            "AZ_NUM_ITERS": str(config.NUM_ITERS),
+            "AZ_ONLINE_EVAL": "on" if config.ONLINE_EVALUATION else "off",
+            "AZ_BATCH_ALLOW_PAST_TARGET": "1",
+        })
+        child = subprocess.Popen(
+            [sys.executable, "-B", str(entrypoint)],
+            cwd=base_dir,
+            env=environment,
+        )
+        try:
+            return_code = child.wait()
+        except KeyboardInterrupt:
+            print(f"Stopping active Mancala seed {seed} safely...", flush=True)
+            _stop_child(child)
+            raise
+        if return_code != 0:
+            raise subprocess.CalledProcessError(return_code, child.args)
+    print("\nAll selected Mancala seeds completed.", flush=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,5 @@
+# CPU-only saved-result plotting. No PyTorch, CUDA or C++ build required.
+# Python 3.10+; for tables alone analyze_saved_results.py --summary-only
+# requires only the Python standard library.
+numpy==1.26.4
+matplotlib==3.10.8
