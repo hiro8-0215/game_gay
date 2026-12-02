@@ -1,0 +1,337 @@
+﻿condition,run_name,anchor_generation,opponent_generation,anchor_score_rate,confidence_low,confidence_high,equivalent_to_anchor,anchor_wins,opponent_wins,draws,total,saturation_onset_generation,saturation_confirmation_generation
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,0,0.591,0.5741296283479184,0.6078703716520816,False,590,408,2,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,1,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,2,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,3,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,4,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,5,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,6,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,7,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,8,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,9,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,10,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,11,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,12,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,13,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,14,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,15,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,16,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,17,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,18,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,19,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 4×4,othello_4_state_space_fixed_fixed-v4_perf-v1_seed42,20,20,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,0,0.8445,0.8249403511553542,0.8640596488446458,False,823,134,43,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,5,0.593,0.570229224439223,0.615770775560777,False,577,391,32,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,10,0.626,0.6053529149504807,0.6466470850495193,False,595,343,62,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,15,0.5735,0.5537878369643744,0.5932121630356256,False,540,393,67,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,20,0.542,0.5240213097862051,0.559978690213795,False,515,431,54,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,25,0.556,0.5360180069840424,0.5759819930159576,False,531,419,50,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,30,0.562,0.5436672435482758,0.5803327564517243,False,533,409,58,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,35,0.59,0.5708972905844739,0.609102709415526,False,568,388,44,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,40,0.529,0.5114168272280155,0.5465831727719845,True,505,447,48,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,45,0.562,0.542398821678706,0.5816011783212941,False,534,410,56,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,50,0.569,0.5524126504489034,0.5855873495510965,False,528,390,82,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,55,0.5445,0.5276465784234277,0.5613534215765723,False,520,431,49,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,60,0.5165,0.49948564060414546,0.5335143593958545,True,479,446,75,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,65,0.5235,0.5081583153671199,0.5388416846328801,True,474,427,99,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,70,0.5,0.4850581353694636,0.5149418646305364,True,458,458,84,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,75,0.5005,0.4860493071360402,0.5149506928639597,True,456,455,89,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,80,0.492,0.47885748400597106,0.5051425159940289,True,443,459,98,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,85,0.5135,0.49819096770728205,0.5288090322927178,True,471,444,85,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,90,0.4835,0.47067868098663457,0.4963213190133654,True,436,469,95,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,95,0.482,0.4674692833399964,0.4965307166600036,True,424,460,116,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,100,0.4795,0.4653644007721263,0.49363559922787364,True,431,472,97,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,105,0.4795,0.4641879507280765,0.49481204927192346,True,432,473,95,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,110,0.4765,0.4624003918245434,0.49059960817545656,True,421,468,111,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,115,0.471,0.459095233066057,0.48290476693394296,True,420,478,102,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,120,0.489,0.476629049606952,0.501370950393048,True,443,465,92,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,125,0.456,0.4398655534482567,0.47213444655174336,False,393,481,126,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,130,0.4965,0.4834525038758304,0.5095474961241696,True,441,448,111,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,135,0.5005,0.4891868548269097,0.5118131451730902,True,457,456,87,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,140,0.489,0.4764744376483749,0.5015255623516252,True,454,476,70,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,145,0.4925,0.47991625965612433,0.5050837403438757,True,453,468,79,1000,60,80
+Othello 6×6,othello_6_state_space_fixed_fixed-v4_perf-v1_seed42,150,150,0.5,0.5,0.5,True,457,457,86,1000,60,80
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,0,0.989,0.9833619588671568,0.9946380411328432,False,982,4,14,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,5,0.969,0.9586038177193729,0.9793961822806271,False,967,29,4,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,10,0.917,0.8999273145528669,0.9340726854471332,False,900,66,34,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,15,0.8905,0.8724361378040334,0.9085638621959665,False,877,96,27,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,20,0.86,0.8404,0.8795999999999999,False,841,121,38,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,25,0.8715,0.8531238838682333,0.8898761161317668,False,843,100,57,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,30,0.8135,0.790857766048452,0.836142233951548,False,782,155,63,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,35,0.8285,0.8060936014900124,0.8509063985099876,False,794,137,69,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,40,0.766,0.7414567924085348,0.7905432075914652,False,724,192,84,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,45,0.7365,0.7115756950195695,0.7614243049804306,False,692,219,89,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,50,0.7305,0.7046951896019491,0.756304810398051,False,690,229,81,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,55,0.724,0.6996805215750476,0.7483194784249524,False,683,235,82,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,60,0.705,0.6782459895688834,0.7317540104311165,False,679,269,52,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,65,0.6715,0.6471981366573704,0.6958018633426296,False,632,289,79,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,70,0.6905,0.6646445216109729,0.7163554783890271,False,649,268,83,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,75,0.6395,0.6161757755521821,0.6628242244478179,False,585,306,109,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,80,0.618,0.5914843048860726,0.6445156951139274,False,564,328,108,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,85,0.6025,0.5739848073402116,0.6310151926597884,False,539,334,127,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,90,0.652,0.6261726375232582,0.6778273624767418,False,595,291,114,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,95,0.614,0.5881938098181191,0.6398061901818809,False,580,352,68,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,100,0.5885,0.561379064413369,0.615620935586631,False,545,368,87,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,105,0.599,0.5725754836007568,0.6254245163992431,False,545,347,108,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,110,0.55,0.5252605885891781,0.574739411410822,False,496,396,108,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,115,0.563,0.5346999511532319,0.591300048846768,False,515,389,96,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,120,0.573,0.5445115143465002,0.6014884856534997,False,526,380,94,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,125,0.593,0.5669197630240551,0.6190802369759448,False,556,370,74,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,130,0.586,0.5590840420868816,0.6129159579131184,False,548,376,76,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,135,0.5855,0.5607505159423021,0.610249484057698,False,535,364,101,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,140,0.5665,0.5391093178665541,0.5938906821334459,False,504,371,125,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,145,0.599,0.5719990841690245,0.6260009158309755,False,568,370,62,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,150,0.578,0.5530412402034643,0.6029587597965356,False,519,363,118,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,155,0.552,0.5237659966513748,0.5802340033486253,False,506,402,92,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,160,0.5715,0.5425302700857842,0.6004697299142158,False,533,390,77,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,165,0.485,0.45738924870318903,0.512610751296811,True,429,459,112,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,170,0.659,0.6331990310104135,0.6848009689895865,False,603,285,112,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,175,0.5655,0.5386584036654379,0.5923415963345621,False,497,366,137,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,180,0.6065,0.5796300238922313,0.6333699761077688,False,550,337,113,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,185,0.586,0.5598088601926373,0.6121911398073626,False,534,362,104,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,190,0.5695,0.5424498383426016,0.5965501616573984,False,516,377,107,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,195,0.5275,0.5019765662313496,0.5530234337686504,False,466,411,123,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,200,0.5335,0.5086824870969433,0.5583175129030566,False,484,417,99,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,205,0.5535,0.5261008871755465,0.5808991128244535,False,490,383,127,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,210,0.613,0.5866437460278041,0.6393562539721959,False,565,339,96,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,215,0.5435,0.5167808666125199,0.5702191333874801,False,498,411,91,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,220,0.576,0.5482919703585183,0.6037080296414816,False,519,367,114,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,225,0.594,0.5670397448915812,0.6209602551084188,False,539,351,110,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,230,0.518,0.4923176127817827,0.5436823872182174,True,469,433,98,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,235,0.579,0.5518129696723589,0.606187030327641,False,536,378,86,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,240,0.489,0.4610285728953895,0.5169714271046104,True,444,466,90,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,245,0.537,0.5120466387097979,0.5619533612902021,False,490,416,94,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,250,0.5295,0.5019269508163756,0.5570730491836243,False,475,416,109,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,255,0.551,0.5237225052425909,0.5782774947574092,False,487,385,128,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,260,0.4615,0.43658341819394575,0.4864165818060543,False,404,481,115,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,265,0.491,0.4659637845318039,0.516036215468196,True,435,453,112,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,270,0.4655,0.4386440666982692,0.49235593330173083,False,410,479,111,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,275,0.468,0.44264949508591994,0.4933505049140801,False,424,488,88,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,280,0.482,0.45790281360855656,0.5060971863914434,True,428,464,108,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,285,0.5095,0.4835405165544165,0.5354594834455835,True,463,444,93,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,290,0.5135,0.49046171747452844,0.5365382825254715,True,462,435,103,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,295,0.4905,0.46446648161775445,0.5165335183822456,True,433,452,115,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,300,0.4575,0.4310216763512776,0.48397832364872245,False,402,487,111,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,305,0.52,0.49333606460212964,0.5466639353978704,True,455,415,130,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,310,0.4405,0.41661802670429027,0.46438197329570974,False,386,505,109,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,315,0.4605,0.4353646970555711,0.4856353029444289,False,406,485,109,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,320,0.4865,0.4612687064710052,0.5117312935289947,True,436,463,101,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,325,0.4825,0.45717338366480864,0.5078266163351913,True,431,466,103,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,330,0.508,0.4824287651588234,0.5335712348411766,True,441,425,134,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,335,0.5005,0.47329658604767916,0.5277034139523208,True,453,452,95,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,340,0.4905,0.46236997355180853,0.5186300264481915,True,446,465,89,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,345,0.4975,0.4714540643953218,0.5235459356046782,True,456,461,83,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,350,0.533,0.5064719682574023,0.5595280317425978,False,491,425,84,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,355,0.4855,0.4597444626807125,0.5112555373192875,True,454,483,63,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,360,0.468,0.4411023538215724,0.49489764617842763,False,418,482,100,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,365,0.4835,0.45828244065340984,0.5087175593465901,True,432,465,103,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,370,0.508,0.48276973627535313,0.5332302637246469,True,458,442,100,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,375,0.463,0.4368784692650704,0.48912153073492964,False,423,497,80,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,380,0.5095,0.4834664816177544,0.5355335183822455,True,459,440,101,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,385,0.5525,0.5271657854897828,0.5778342145102172,False,516,411,73,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,390,0.5265,0.5015016739478255,0.5514983260521744,False,491,438,71,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,395,0.5425,0.517059649316769,0.567940350683231,False,505,420,75,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,400,0.5435,0.5172532545237282,0.5697467454762718,False,508,421,71,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,405,0.5205,0.49371295412230554,0.5472870458776944,True,487,446,67,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,410,0.5095,0.4808950445174911,0.5381049554825088,True,480,461,59,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,415,0.5115,0.4864908975128168,0.5365091024871831,True,473,450,77,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,420,0.5005,0.47562485527982395,0.525375144720176,True,452,451,97,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,425,0.51,0.4864728000332264,0.5335271999667737,True,461,441,98,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,430,0.509,0.48365815161913567,0.5343418483808644,True,461,443,96,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,435,0.52,0.49287094008662363,0.5471290599133765,True,461,421,118,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,440,0.5145,0.48912085088858887,0.5398791491114111,True,452,423,125,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,445,0.5235,0.4973502280325832,0.5496497719674167,True,465,418,117,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,450,0.5215,0.4973650246557047,0.5456349753442952,True,459,416,125,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,455,0.518,0.4947565760544315,0.5412434239455685,True,454,418,128,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,460,0.529,0.5062194219064451,0.551780578093555,False,472,414,114,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,465,0.5155,0.4923879849064741,0.5386120150935259,True,451,420,129,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,470,0.5025,0.47914213280455936,0.5258578671954406,True,444,439,117,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,475,0.5125,0.4906580118833065,0.5343419881166934,True,452,427,121,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,480,0.5245,0.5030033404468534,0.5459966595531466,True,468,419,113,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,485,0.516,0.4947339144742815,0.5372660855257185,True,454,422,124,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,490,0.5145,0.4936597880031861,0.5353402119968138,True,452,423,125,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,495,0.4805,0.45900871306719726,0.5019912869328027,True,405,444,151,1000,320,340
+Othello 8×8,othello_8_state_space_fixed_fixed-v4_perf-v1_seed42,500,500,0.5,0.5,0.5,True,414,414,172,1000,320,340
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,0,0.937,0.9235405910017876,0.9504594089982125,False,921,47,32,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,5,0.572,0.5562881185838464,0.5877118814161535,False,503,359,138,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,10,0.541,0.5280394563314509,0.5539605436685492,False,459,377,164,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,15,0.532,0.51806426131037,0.5459357386896301,True,449,385,166,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,20,0.5215,0.5091185525368571,0.5338814474631428,True,442,399,159,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,25,0.518,0.5067546828628522,0.5292453171371478,True,430,394,176,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,30,0.5305,0.517137102212673,0.543862897787327,True,457,396,147,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,35,0.515,0.5023533262589159,0.5276466737410841,True,437,407,156,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,40,0.5285,0.5167896119972757,0.5402103880027243,True,434,377,189,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,45,0.5155,0.5053489508523702,0.5256510491476297,True,430,399,171,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,50,0.518,0.5074615009073278,0.5285384990926723,True,430,394,176,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,55,0.5185,0.5082929832378719,0.5287070167621281,True,434,397,169,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,60,0.525,0.5150441254086969,0.5349558745913031,True,432,382,186,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,65,0.509,0.5000439024029247,0.5179560975970753,True,420,402,178,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,70,0.521,0.5115666503844106,0.5304333496155894,True,435,393,172,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,75,0.516,0.5080333673819775,0.5239666326180226,True,430,398,172,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,80,0.5125,0.5043071894756086,0.5206928105243913,True,419,394,187,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,85,0.5135,0.5047509870697027,0.5222490129302972,True,424,397,179,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,90,0.509,0.4985557947335714,0.5194442052664285,True,426,408,166,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,95,0.5265,0.51605441273136,0.53694558726864,True,443,390,167,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,100,0.5265,0.5150019095076643,0.5379980904923356,True,443,390,167,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,105,0.5295,0.5177266692123396,0.5412733307876604,True,440,381,179,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,110,0.5145,0.5044327209527683,0.5245672790472317,True,426,397,177,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,115,0.5115,0.5019919664386158,0.5210080335613841,True,417,394,189,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,120,0.5025,0.49563663409228625,0.5093633659077136,True,408,403,189,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,125,0.5075,0.4986957254415254,0.5163042745584745,True,416,401,183,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,130,0.504,0.4965373160254364,0.5114626839745636,True,410,402,188,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,135,0.5025,0.4950970013658278,0.5099029986341721,True,410,405,185,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,140,0.508,0.49994113122505,0.51605886877495,True,415,399,186,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,145,0.5005,0.4920045645168657,0.5089954354831342,True,407,406,187,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,150,0.507,0.49893396969446685,0.5150660303055332,True,415,401,184,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,155,0.502,0.4937943963621118,0.5102056036378882,True,408,404,188,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,160,0.5095,0.5015137021651949,0.517486297834805,True,412,393,195,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,165,0.5065,0.49802361616218727,0.5149763838378126,True,401,388,211,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,170,0.5,0.4934929050591575,0.5065070949408426,True,396,396,208,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,175,0.501,0.49479634886742097,0.507203651132579,True,400,398,202,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,180,0.501,0.49479634886742097,0.507203651132579,True,400,398,202,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,185,0.509,0.5033347152142715,0.5146652847857285,True,408,390,202,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,190,0.504,0.4998528725444876,0.5081471274555124,True,403,395,202,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,195,0.513,0.5070613744226888,0.5189386255773112,True,413,387,200,1000,15,35
+Kalah（マンカラ）4穴,mancala_4_external_validity_mancala-v1_native-mcts-v2_seed42,200,200,0.5,0.5,0.5,True,403,403,194,1000,15,35
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,0,0.993,0.9878455981028023,0.9981544018971977,False,993,7,0,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,5,0.999,0.99704,1.0,False,999,1,0,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,10,0.999,0.99704,1.0,False,999,1,0,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,15,0.998,0.9956035122560267,1.0,False,997,1,2,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,20,0.9995,0.9985200000000001,1.0,False,999,0,1,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,25,0.999,0.9976154601120217,1.0,False,998,0,2,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,30,0.874,0.8559384287085805,0.8920615712914195,False,853,105,42,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,35,0.785,0.7642782901642496,0.8057217098357504,False,751,181,68,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,40,0.694,0.6720884661552218,0.7159115338447781,False,667,279,54,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,45,0.67,0.6481789496936343,0.6918210503063658,False,629,289,82,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,50,0.615,0.5951802895620625,0.6348197104379375,False,582,352,66,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,55,0.5815,0.5628391125011566,0.6001608874988434,False,548,385,67,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,60,0.5335,0.5155713189551485,0.5514286810448514,False,492,425,83,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,65,0.5115,0.49468133084741456,0.5283186691525854,True,465,442,93,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,70,0.4945,0.47853807187401853,0.5104619281259815,True,446,457,97,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,75,0.509,0.4939505803812332,0.5240494196187668,True,464,446,90,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,80,0.495,0.4798090339049222,0.5101909660950779,True,461,471,68,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,85,0.4925,0.47691041725444966,0.5080895827455503,True,449,464,87,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,90,0.497,0.48186844425849357,0.5121315557415065,True,453,459,88,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,95,0.499,0.482821477013892,0.515178522986108,True,457,459,84,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,100,0.492,0.4775330008873072,0.5064669991126928,True,455,471,74,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,105,0.4965,0.48185404188938274,0.5111459581106172,True,455,462,83,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,110,0.4855,0.4703243085686074,0.5006756914313926,True,448,477,75,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,115,0.4995,0.48525048855740294,0.5137495114425971,True,458,459,83,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,120,0.484,0.46818360922225083,0.49981639077774914,True,443,475,82,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,125,0.5025,0.4880509054724757,0.5169490945275241,True,460,455,85,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,130,0.5,0.4856494782342279,0.5143505217657721,True,459,459,82,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,135,0.505,0.49006457721698465,0.5199354227830154,True,468,458,74,1000,65,85
+Kalah（マンカラ）6穴,mancala_6_external_validity_mancala-v1_native-mcts-v2_seed42,140,140,0.5,0.5,0.5,True,463,463,74,1000,65,85
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,0,0.7915,0.7707082371212248,0.8122917628787751,False,734,151,115,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,5,0.708,0.6840534405264296,0.7319465594735703,False,639,223,138,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,10,0.682,0.6596946297433877,0.7043053702566124,False,615,251,134,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,15,0.681,0.6590226869390556,0.7029773130609445,False,609,247,144,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,20,0.6375,0.614415648708506,0.660584351291494,False,551,276,173,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,25,0.63,0.6066864639763967,0.6533135360236033,False,552,292,156,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,30,0.591,0.5676668241555081,0.6143331758444919,False,501,319,180,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,35,0.596,0.5735384802709818,0.6184615197290182,False,509,317,174,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,40,0.6285,0.6058119110641923,0.6511880889358076,False,554,297,149,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,45,0.612,0.5884227883536234,0.6355772116463766,False,541,317,142,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,50,0.5735,0.5504985050411787,0.5965014949588213,False,491,344,165,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,55,0.5645,0.5418370348988851,0.5871629651011149,False,489,360,151,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,60,0.5625,0.540265021057416,0.584734978942584,False,479,354,167,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,65,0.5625,0.5411031321940849,0.5838968678059151,False,465,340,195,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,70,0.528,0.5071042196011503,0.5488957803988498,True,431,375,194,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,75,0.555,0.533782661077744,0.5762173389222561,False,472,362,166,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,80,0.55,0.5291440478164394,0.5708559521835607,False,460,360,180,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,85,0.544,0.5214478354686275,0.5665521645313726,False,462,374,164,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,90,0.514,0.49308801503849864,0.5349119849615014,True,426,398,176,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,95,0.525,0.5043993890784598,0.5456006109215402,True,438,388,174,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,100,0.511,0.4893954113832594,0.5326045886167406,True,422,400,178,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,105,0.533,0.5122067098073906,0.5537932901926095,False,432,366,202,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,110,0.5175,0.49806393709924346,0.5369360629007565,True,419,384,197,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,115,0.5305,0.5107933054313605,0.5502066945686395,False,436,375,189,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,120,0.529,0.5090093401368657,0.5489906598631343,True,434,376,190,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,125,0.506,0.48599875242368074,0.5260012475763193,True,417,405,178,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,130,0.515,0.49597300514883835,0.5340269948511617,True,414,384,202,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,135,0.5295,0.5099777785726388,0.5490222214273611,True,431,372,197,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,140,0.514,0.4954277640361373,0.5325722359638627,True,419,391,190,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,145,0.4955,0.4773893178257241,0.5136106821742759,True,395,404,201,1000,120,140
+Connect Four 7×6,connect4_7x6_state_space_fixed_fixed-v4_placement-v1_seed42,150,150,0.5,0.5,0.5,True,393,393,214,1000,120,140
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,0,0.761,0.7390858311955762,0.7829141688044238,False,761,239,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,1,0.515,0.5070184029302672,0.5229815970697328,True,515,485,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,2,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,3,0.499,0.49704,0.50096,True,499,501,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,4,0.503,0.49862082135426944,0.5073791786457306,True,503,497,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,5,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,6,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,7,0.503,0.49862082135426944,0.5073791786457306,True,503,497,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,8,0.501,0.49904,0.50296,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,9,0.501,0.49904,0.50296,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,10,0.502,0.49923092022404353,0.5047690797759565,True,502,498,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,11,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,12,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,13,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,14,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,15,0.504,0.4992070245120535,0.5087929754879466,True,504,496,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,16,0.502,0.49808,0.50592,True,502,498,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,17,0.501,0.49904,0.50296,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,18,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,19,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,20,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,21,0.501,0.49904,0.50296,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,22,0.503,0.4996119904933968,0.5063880095066032,True,503,497,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,23,0.503,0.4996119904933968,0.5063880095066032,True,503,497,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,24,0.501,0.49904,0.50296,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,25,0.503,0.4996119904933968,0.5063880095066032,True,503,497,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,26,0.501,0.49661379499011077,0.5053862050098893,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,27,0.503,0.4978158122327976,0.5081841877672024,True,503,497,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,28,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,29,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,30,0.501,0.49661379499011077,0.5053862050098893,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,31,0.499,0.49704,0.50096,True,499,501,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,32,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,33,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,34,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,35,0.501,0.49904,0.50296,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,36,0.499,0.49704,0.50096,True,499,501,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,37,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,38,0.5,0.4972253653944368,0.5027746346055632,True,500,500,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,39,0.501,0.4976029134255382,0.5043970865744618,True,501,499,0,1000,1,5
+Hex 4×4,hex_4_state_space_fixed_fixed-v4_placement-v1_seed42,40,40,0.5,0.5,0.5,True,500,500,0,1000,1,5
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,0,0.872,0.8518736642684278,0.8921263357315722,False,872,128,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,5,0.746,0.7235470505572796,0.7684529494427204,False,746,254,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,10,0.73,0.7076129797124604,0.7523870202875396,False,730,270,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,15,0.723,0.7001583356459972,0.7458416643540028,False,723,277,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,20,0.706,0.6837053318199503,0.7282946681800496,False,706,294,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,25,0.663,0.6411646657262663,0.6848353342737338,False,663,337,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,30,0.702,0.6792554415942154,0.7247445584057846,False,702,298,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,35,0.691,0.6691491579247206,0.7128508420752793,False,691,309,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,40,0.689,0.6664965330482234,0.7115034669517765,False,689,311,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,45,0.606,0.5858453781388802,0.6261546218611198,False,606,394,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,50,0.602,0.5824597946158976,0.6215402053841024,False,602,398,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,55,0.597,0.5769743258177682,0.6170256741822318,False,597,403,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,60,0.591,0.5725494100544541,0.6094505899455458,False,591,409,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,65,0.576,0.5577581753892253,0.5942418246107746,False,576,424,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,70,0.57,0.5515742534405645,0.5884257465594354,False,570,430,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,75,0.555,0.5375672112314611,0.572432788768539,False,555,445,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,80,0.551,0.5341456077571527,0.5678543922428474,False,551,449,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,85,0.544,0.5280454891132549,0.5599545108867452,False,544,456,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,90,0.537,0.5220244253909996,0.5519755746090005,False,537,463,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,95,0.531,0.5161773731973492,0.5458226268026508,True,531,469,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,100,0.529,0.514146243000709,0.5438537569992911,True,529,471,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,105,0.523,0.5094153368335209,0.5365846631664791,True,523,477,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,110,0.513,0.5001852125747828,0.5258147874252173,True,513,487,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,115,0.514,0.5016524083790532,0.5263475916209468,True,514,486,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,120,0.512,0.4984479619735872,0.5255520380264128,True,512,488,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,125,0.511,0.49878561851627107,0.5232143814837289,True,511,489,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,130,0.502,0.48928623790165215,0.5147137620983478,True,502,498,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,135,0.51,0.4985935854632067,0.5214064145367934,True,510,490,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,140,0.503,0.49139585576067524,0.5146041442393248,True,503,497,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,145,0.493,0.48140913205841435,0.5045908679415857,True,493,507,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,150,0.502,0.4902295303785184,0.5137704696214815,True,502,498,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,155,0.497,0.4860794245051702,0.5079205754948297,True,497,503,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,160,0.504,0.4922334553948966,0.5157665446051034,True,504,496,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,165,0.494,0.4844028120350976,0.5035971879649024,True,494,506,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,170,0.502,0.491255319291526,0.512744680708474,True,502,498,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,175,0.502,0.49279925140276626,0.5112007485972337,True,502,498,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,180,0.498,0.4896779461452883,0.5063220538547116,True,498,502,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,185,0.501,0.4934018567820341,0.5085981432179659,True,501,499,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,190,0.499,0.49091109540449945,0.5070889045955006,True,499,501,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,195,0.506,0.4992239809867936,0.5127760190132065,True,506,494,0,1000,95,115
+Hex 6×6,hex_6_state_space_fixed_fixed-v4_placement-v1_seed42,200,200,0.5,0.5,0.5,True,500,500,0,1000,95,115

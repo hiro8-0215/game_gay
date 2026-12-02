@@ -9,7 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED = {".git", ".venv", "venv", "__pycache__", "output", "tmp", "build", ".pytest_cache"}
-SUFFIXES = {".py", ".cpp", ".h", ".md", ".txt", ".json", ".jsonl", ".csv", ".png", ".sh"}
+SUFFIXES = {".py", ".cpp", ".h", ".md", ".txt", ".json", ".jsonl", ".csv", ".png",
+            ".sh", ".ipynb", ".tex", ".pdf", ".pptx"}
 
 
 def main():
@@ -31,7 +32,9 @@ def main():
         relative = filename.relative_to(ROOT)
         if EXCLUDED.intersection(relative.parts) or not filename.is_file() or filename == manifest_path:
             continue
-        if filename.suffix not in SUFFIXES and filename.name not in {".gitignore", ".gitattributes", "LICENSE"}:
+        if filename.suffix not in SUFFIXES and filename.name not in {
+            ".gitignore", ".gitattributes", "LICENSE", "Dockerfile.pytorch"
+        }:
             continue
         raw = filename.read_bytes()
         name = relative.as_posix()

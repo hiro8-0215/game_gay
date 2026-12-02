@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "policy": "requested_stop_generation_only; learning_schedule_is_absolute",
+  "requests": [
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 0,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-16T21:14:09.715641+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 46,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T00:07:10.381435+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 60,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T01:05:22.073449+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 82,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T11:57:34.816070+00:00"
+    },
+    {
+      "requested_stop_generation": 140,
+      "resumed_from_generation": 138,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T14:14:51.767530+00:00"
+    }
+  ]
+}

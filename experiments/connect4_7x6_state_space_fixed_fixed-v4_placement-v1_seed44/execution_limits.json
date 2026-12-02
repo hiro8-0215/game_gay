@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "policy": "requested_stop_generation_only; learning_schedule_is_absolute",
+  "requests": [
+    {
+      "requested_stop_generation": 150,
+      "resumed_from_generation": 0,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-10-01T02:26:25.433497+00:00"
+    },
+    {
+      "requested_stop_generation": 150,
+      "resumed_from_generation": 9,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-10-03T05:04:30.826301+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 9,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-10-03T10:41:50.018345+00:00"
+    }
+  ]
+}

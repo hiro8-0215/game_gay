@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "policy": "requested_stop_generation_only; learning_schedule_is_absolute",
+  "requests": [
+    {
+      "requested_stop_generation": 50,
+      "resumed_from_generation": 0,
+      "online_evaluation": false,
+      "checkpoint_interval": 1,
+      "requested_at_utc": "2026-09-13T15:10:42.766573+00:00"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "policy": "requested_stop_generation_only; learning_schedule_is_absolute",
+  "requests": [
+    {
+      "requested_stop_generation": 50,
+      "resumed_from_generation": 0,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T02:31:48.888783+00:00"
+    },
+    {
+      "requested_stop_generation": 150,
+      "resumed_from_generation": 50,
+      "online_evaluation": true,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T09:37:36.512413+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 66,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-17T15:00:00.550941+00:00"
+    },
+    {
+      "requested_stop_generation": 150,
+      "resumed_from_generation": 128,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-18T10:54:48.176676+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 150,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-22T09:47:41.222193+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 150,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-22T11:38:25.365126+00:00"
+    },
+    {
+      "requested_stop_generation": 200,
+      "resumed_from_generation": 152,
+      "online_evaluation": false,
+      "checkpoint_interval": 5,
+      "requested_at_utc": "2026-08-23T08:59:21.600017+00:00"
+    }
+  ]
+}

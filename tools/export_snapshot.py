@@ -9,14 +9,13 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
 
 CODE_DIRS = {"othello", "mancala", "connect4", "hex", "gobang", "tictactoe",
-             "tictactoe_3d", "tafl", "santorini", "rts", "dotsandboxes"}
-SOURCE_SUFFIXES = {".py", ".cpp", ".h", ".md", ".txt", ".json", ".sh"}
+             "tictactoe_3d", "tafl", "santorini", "rts", "dotsandboxes", "docker"}
+SOURCE_SUFFIXES = {".py", ".cpp", ".h", ".md", ".txt", ".json", ".sh", ".ipynb"}
 RESULT_SUFFIXES = {".json", ".csv", ".png"}
 EXCLUDE_PARTS = {"__pycache__", ".git", "build", "recovery_archive", "archives", "replay"}
 
@@ -48,12 +47,23 @@ def export(source: Path, destination: Path) -> dict:
                 put(Path(item.name), item.read_bytes(), "source")
         elif item.is_dir() and item.name in CODE_DIRS:
             for file in sorted(item.rglob("*")):
-                if not file.is_file() or file.suffix not in SOURCE_SUFFIXES:
+                if not file.is_file() or (
+                    file.suffix not in SOURCE_SUFFIXES and file.name != "Dockerfile.pytorch"
+                ):
                     continue
                 relative = file.relative_to(source)
                 if EXCLUDE_PARTS.intersection(relative.parts):
                     continue
-                put(relative, file.read_bytes(), "source")
+                raw = file.read_bytes()
+                if file.suffix == ".ipynb":
+                    notebook = json.loads(raw)
+                    for cell in notebook["cells"]:
+                        if cell["cell_type"] == "code":
+                            cell["outputs"] = []
+                            cell["execution_count"] = None
+                        cell.get("metadata", {}).pop("outputId", None)
+                    raw = (json.dumps(notebook, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+                put(relative, raw, "source")
 
     for name in ("launch.json", "tasks.json"):
         data = json.loads((source / ".vscode" / name).read_text(encoding="utf-8-sig"))
@@ -88,6 +98,11 @@ def export(source: Path, destination: Path) -> dict:
 
     experiments = source / "experiments"
     for run in sorted(experiments.iterdir()):
+        if run.is_file() and run.suffix in RESULT_SUFFIXES:
+            if run.suffix == ".json":
+                json.loads(run.read_text(encoding="utf-8-sig"))
+            put(Path("experiments") / run.name, run.read_bytes(), "saved_result")
+            continue
         if not run.is_dir() or run.name == "batch_runs":
             continue
         is_run = (run / "run_config.json").is_file()
@@ -103,7 +118,7 @@ def export(source: Path, destination: Path) -> dict:
             # are exported, not arbitrary JSON used by training persistence.
             within = file.relative_to(run)
             if is_run and len(within.parts) == 1 and file.suffix == ".json":
-                if file.name not in {"run_config.json", "saturation.json"}:
+                if file.name not in {"run_config.json", "saturation.json", "execution_limits.json"}:
                     continue
             if is_run and len(within.parts) > 1 and within.parts[0] not in {"evaluations", "metrics"}:
                 continue
