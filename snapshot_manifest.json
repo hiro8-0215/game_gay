@@ -40,6 +40,24 @@
       "kind": "portable_editor_settings"
     },
     {
+      "path": "analysis_data/evaluation_audit.csv",
+      "bytes": 4473,
+      "sha256": "32b2677d4516571857e63776baf28e41f76f1c334cbbdbd93e3d46430ab22e02",
+      "kind": "published_code_or_documentation"
+    },
+    {
+      "path": "analysis_data/selfplay_by_generation.csv",
+      "bytes": 886775,
+      "sha256": "444d4e12c08a0e6b04d27911173eb9556cab0bcb1a5d6267bdb007383ebd23b6",
+      "kind": "published_code_or_documentation"
+    },
+    {
+      "path": "analysis_data/selfplay_summary.csv",
+      "bytes": 6108,
+      "sha256": "319b14d60d848459a30ae1fc3b3bc7da3e8bf5c90f7bf04f5d81a9c79a63b8ee",
+      "kind": "published_code_or_documentation"
+    },
+    {
       "path": "analyze_all_crossgame_saturation.py",
       "bytes": 3911,
       "sha256": "2a5a6d9990444c620d7875e16b4f9f6896bb6ac3b11ab9680d6278b1b14ed9d2",
@@ -421,6 +439,12 @@
       "path": "docs/research/notebookLM_codes/saturator.py",
       "bytes": 8156,
       "sha256": "406ada2d86c08b3c9a26baada0a2d9608ec961925d1f70d062b8e71ae8813fa4",
+      "kind": "published_code_or_documentation"
+    },
+    {
+      "path": "docs/research/paper_analysis_data.md",
+      "bytes": 3733,
+      "sha256": "ebc40e43d5f24b865a8d610866da2d5092a8f36dc5267fa142e1f936338d8167",
       "kind": "published_code_or_documentation"
     },
     {
@@ -35741,8 +35765,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8277,
-      "sha256": "166f9107b24b104a459c7e5ad65a569a7800c47c79772991a49bcd5c4a2432da",
+      "bytes": 8557,
+      "sha256": "efb35bb444cc2f920d20fef010fbaebfdb115d0d9cb77a8acfc514a57aed3c87",
       "kind": "published_code_or_documentation"
     },
     {
@@ -36220,6 +36244,18 @@
       "kind": "source"
     },
     {
+      "path": "tools/aggregate_selfplay.py",
+      "bytes": 5143,
+      "sha256": "398582e20a6a141f6538c594da3d25efe9dc7873fd3f771629a69e1339d56dc7",
+      "kind": "published_code_or_documentation"
+    },
+    {
+      "path": "tools/check_paper_results.py",
+      "bytes": 7747,
+      "sha256": "cb684563be907138c1d880a2263485143c9bcd5b7f5b56d975eb8eed7b47dbcc",
+      "kind": "published_code_or_documentation"
+    },
+    {
       "path": "tools/export_snapshot.py",
       "bytes": 8113,
       "sha256": "6a961ffb7d3ab05baa5cf8499a9569f5f9991fd3765f908e20c3f7754c21fe69",
@@ -36262,5 +36298,5 @@
       "kind": "source"
     }
   ],
-  "prepared_at_utc": "2026-12-02T11:30:04.152005+00:00"
+  "prepared_at_utc": "2026-12-02T11:45:01.025112+00:00"
 }
